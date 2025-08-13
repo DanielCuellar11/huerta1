@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniHelp - Tu Portal Estudiantil Integral</title>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header class="bg-unihelp-dark text-white py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div class="logo d-flex align-items-center">
+                <h1 class="h3 mb-0 me-2"><span class="text-unihelp-green">U</span>ni<span class="text-unihelp-green">H</span>elp</h1>
+            </div>
+            <nav class="d-none d-lg-block"> <ul class="nav">
+                    <li class="nav-item"><a class="nav-link text-white" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#dashboard">Mi Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#calendario">Calendario y Tareas</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#recursos">Recursos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#servicios">Servicios</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#eventos">Eventos</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#noticias">Noticias</a></li>
+                    <li class="nav-item"><a class="nav-link text-white" href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="user-area d-flex align-items-center">
+                <a href="#" class="btn btn-light btn-sm me-2" data-bs-toggle="modal" data-bs-target="#loginModal">
+                    <i class="fas fa-sign-in-alt me-1"></i> Iniciar Sesión
+                </a>
+                <a href="#" class="btn btn-outline-light btn-sm">
+                    <i class="fas fa-user me-1"></i> Mi Perfil
+                </a>
+                <button class="btn btn-unihelp-green d-lg-none ms-2" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasNavbar" aria-controls="offcanvasNavbar">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <div class="offcanvas offcanvas-end bg-unihelp-dark text-white" tabindex="-1" id="offcanvasNavbar" aria-labelledby="offcanvasNavbarLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="offcanvasNavbarLabel">Menú UniHelp</h5>
+            <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item"><a class="nav-link text-white" href="#inicio" data-bs-dismiss="offcanvas">Inicio</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#dashboard" data-bs-dismiss="offcanvas">Mi Dashboard</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#calendario" data-bs-dismiss="offcanvas">Calendario y Tareas</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#recursos" data-bs-dismiss="offcanvas">Recursos</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#servicios" data-bs-dismiss="offcanvas">Servicios Estudiantiles</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#eventos" data-bs-dismiss="offcanvas">Eventos y Talleres</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#noticias" data-bs-dismiss="offcanvas">Noticias</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="#contacto" data-bs-dismiss="offcanvas">Contacto</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <main>
+        <section id="inicio" class="hero text-center py-5 bg-light">
+            <div class="container">
+                <h2 class="display-4 text-unihelp-green mb-3">Bienvenido a UniHelp: Tu Compañero Académico</h2>
+                <p class="lead mb-4">La plataforma diseñada para simplificar tu vida universitaria. Accede a tus calificaciones, gestiona tus tareas y encuentra todos los recursos que necesitas en un solo lugar.</p>
+                <div class="input-group mb-4 mx-auto" style="max-width: 500px;">
+                    <input type="text" class="form-control" placeholder="Buscar en UniHelp..." aria-label="Buscar en UniHelp">
+                    <button class="btn btn-unihelp-green" type="button"><i class="fas fa-search me-1"></i> Buscar</button>
+                </div>
+                <a href="#dashboard" class="btn btn-lg btn-outline-unihelp-green"><i class="fas fa-tachometer-alt me-2"></i> Explora tu Dashboard</a>
+            </div>
+        </section>
+
+        ---
+
+        <section id="dashboard" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Mi Dashboard Personal</h2>
+                <p class="text-center mb-5 text-muted">Aquí verás un resumen rápido de tu progreso académico, próximas entregas y notificaciones importantes.</p>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="card h-100 bg-unihelp-dark text-white shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-chart-line me-2"></i> Calificaciones Recientes</h3>
+                                <p class="card-text">Matemáticas: <strong>9.5</strong></p>
+                                <p class="card-text">Historia: <strong>8.0</strong></p>
+                                <p class="card-text">Programación: <strong>10.0</strong></p>
+                                <a href="#" class="btn btn-sm btn-light mt-2">Ver todas mis calificaciones</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 bg-info text-white shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-calendar-alt me-2"></i> Próximas Tareas</h3>
+                                <ul class="list-unstyled">
+                                    <li>Ensayo de Biología - <small>2025-07-15</small></li>
+                                    <li>Examen de Física - <small>2025-07-20</small></li>
+                                    <li>Proyecto de Diseño - <small>2025-07-25</small></li>
+                                </ul>
+                                <a href="#calendario" class="btn btn-sm btn-light mt-2">Ver calendario completo</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 bg-warning text-dark shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-bell me-2"></i> Notificaciones</h3>
+                                <p class="card-text">¡Nuevo anuncio del Departamento de Becas!</p>
+                                <p class="card-text">Cambio de horario en clase de Química.</p>
+                                <a href="#noticias" class="btn btn-sm btn-dark mt-2">Ver todas las noticias</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 bg-success text-white shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-graduation-cap me-2"></i> Progreso de Carrera</h3>
+                                <p class="card-text">Créditos aprobados: <strong>60 / 180</strong></p>
+                                <div class="progress mt-3">
+                                    <div class="progress-bar bg-light" role="progressbar" style="width: 33%;" aria-valuenow="33" aria-valuemin="0" aria-valuemax="100">33%</div>
+                                </div>
+                                <a href="#" class="btn btn-sm btn-light mt-2">Mi plan de estudios</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        ---
+
+        <section id="calendario" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-4">Calendario y Gestión de Tareas</h2>
+                <p class="text-center mb-5 text-muted">Organiza tu tiempo con nuestro calendario interactivo y nunca olvides una entrega importante.</p>
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <div class="card shadow-sm p-3">
+                            <h3 class="h5 mb-3"><i class="fas fa-calendar-day me-2"></i> Calendario Interactivo</h3>
+                            <div id="fullcalendar-placeholder" class="border p-4 text-center text-muted" style="min-height: 300px;">
+                                [Espacio para el calendario interactivo - Requiere JS externo]
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="card shadow-sm p-3">
+                            <h3 class="h5 mb-3"><i class="fas fa-tasks me-2"></i> Mis Tareas</h3>
+                            <div class="input-group mb-3">
+                                <input type="text" id="newTaskDescription" class="form-control" placeholder="Descripción de la nueva tarea...">
+                                <input type="date" id="newTaskDate" class="form-control">
+                                <button class="btn btn-unihelp-green" id="addTaskBtn"><i class="fas fa-plus me-1"></i> Añadir</button>
+                            </div>
+                            <ul class="list-group" id="taskList">
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <input class="form-check-input me-1" type="checkbox" id="task1">
+                                        <label class="form-check-label" for="task1">Terminar Proyecto de programación <span class="badge bg-secondary ms-2">2025-07-18</span></label>
+                                    </div>
+                                    <button class="btn btn-danger btn-sm delete-task-btn"><i class="fas fa-trash-alt"></i></button>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center list-group-item-success">
+                                    <div>
+                                        <input class="form-check-input me-1" type="checkbox" id="task2" checked>
+                                        <label class="form-check-label text-decoration-line-through" for="task2">Leer capítulo 5 de Economía <span class="badge bg-secondary ms-2">2025-07-05</span></label>
+                                    </div>
+                                    <button class="btn btn-danger btn-sm delete-task-btn"><i class="fas fa-trash-alt"></i></button>
+                                </li>
+                                <li class="list-group-item d-flex justify-content-between align-items-center">
+                                    <div>
+                                        <input class="form-check-input me-1" type="checkbox" id="task3">
+                                        <label class="form-check-label" for="task3">Preparar presentación <span class="badge bg-secondary ms-2">2025-07-22</span></label>
+                                    </div>
+                                    <button class="btn btn-danger btn-sm delete-task-btn"><i class="fas fa-trash-alt"></i></button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        ---
+
+        <section id="recursos" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Biblioteca de Recursos Académicos</h2>
+                <p class="text-center mb-5 text-muted">Accede a material de estudio, guías, tutoriales y enlaces útiles para todas tus materias. Puedes buscar o navegar por categorías.</p>
+                <div class="d-flex justify-content-center mb-4">
+                    <button class="btn btn-outline-unihelp-green mx-1 active" data-filter="all">Todos</button>
+                    <button class="btn btn-outline-unihelp-green mx-1" data-filter="matematicas">Matemáticas</button>
+                    <button class="btn btn-outline-unihelp-green mx-1" data-filter="programacion">Programación</button>
+                    <button class="btn btn-outline-unihelp-green mx-1" data-filter="historia">Historia</button>
+                    <button class="btn btn-outline-unihelp-green mx-1" data-filter="fisica">Física</button>
+                </div>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4" id="resourceList">
+                    <div class="col" data-category="programacion">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-file-pdf me-2"></i> Apuntes de Clase: Cálculo I</h3>
+                                <p class="card-text text-muted">Descarga las notas de tus clases de Cálculo Integral.</p>
+                                <a href="#" class="btn btn-sm btn-unihelp-green"><i class="fas fa-download me-1"></i> Descargar PDF</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col" data-category="programacion">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-book-open me-2"></i> Guía de Estudio: Algoritmos</h3>
+                                <p class="card-text text-muted">Guía completa para entender y aplicar algoritmos complejos.</p>
+                                <a href="#" class="btn btn-sm btn-unihelp-green"><i class="fas fa-eye me-1"></i> Ver Guía</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col" data-category="programacion">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-video me-2"></i> Video Tutorial: Python Básico</h3>
+                                <p class="card-text text-muted">Introducción a Python para principiantes.</p>
+                                <a href="#" class="btn btn-sm btn-unihelp-green"><i class="fas fa-play-circle me-1"></i> Ver Video</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col" data-category="matematicas">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-globe me-2"></i> Enlace Externo: Biblioteca Digital</h3>
+                                <p class="card-text text-muted">Acceso directo a la biblioteca digital de la universidad.</p>
+                                <a href="#" class="btn btn-sm btn-info text-white" target="_blank"><i class="fas fa-external-link-alt me-1"></i> Ir al Sitio</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col" data-category="historia">
+                        <div class="card h-100 shadow-sm">
+                            <div class="card-body">
+                                <h3 class="card-title h5"><i class="fas fa-file-alt me-2"></i> Artículo: Revolución Mexicana</h3>
+                                <p class="card-text text-muted">Análisis detallado de las causas y consecuencias de la Revolución Mexicana.</p>
+                                <a href="#" class="btn btn-sm btn-unihelp-green"><i class="fas fa-book-reader me-1"></i> Leer Artículo</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        ---
+
+        <section id="servicios" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-4">Servicios Estudiantiles</h2>
+                <p class="text-center mb-5 text-muted">Tu punto de acceso a todos los servicios de apoyo y asistencia que la universidad ofrece.</p>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4">
+                    <div class="col">
+                        <div class="card h-100 text-center shadow-sm">
+                            <div class="card-body">
+                                <i class="fas fa-chalkboard-teacher fa-3x text-unihelp-green mb-3"></i>
+                                <h3 class="card-title h5">Asesoría Académica</h3>
+                                <p class="card-text text-muted">Soporte personalizado para tus desafíos de estudio.</p>
+                                <a href="#" class="btn btn-sm btn-outline-unihelp-green mt-2">Solicitar Asesoría</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 text-center shadow-sm">
+                            <div class="card-body">
+                                <i class="fas fa-file-invoice fa-3x text-success mb-3"></i>
+                                <h3 class="card-title h5">Trámites Administrativos</h3>
+                                <p class="card-text text-muted">Inscripciones, bajas, certificados y más.</p>
+                                <a href="#" class="btn btn-sm btn-outline-success mt-2">Ver Trámites</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 text-center shadow-sm">
+                            <div class="card-body">
+                                <i class="fas fa-briefcase fa-3x text-info mb-3"></i>
+                                <h3 class="card-title h5">Bolsa de Trabajo</h3>
+                                <p class="card-text text-muted">Encuentra oportunidades laborales y de prácticas.</p>
+                                <a href="#" class="btn btn-sm btn-outline-info mt-2">Explorar Ofertas</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 text-center shadow-sm">
+                            <div class="card-body">
+                                <i class="fas fa-heartbeat fa-3x text-warning mb-3"></i>
+                                <h3 class="card-title h5">Bienestar Universitario</h3>
+                                <p class="card-text text-muted">Servicios de salud, psicología y apoyo personal.</p>
+                                <a href="#" class="btn btn-sm btn-outline-warning mt-2">Conocer Servicios</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        ---
+
+        <section id="eventos" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Próximos Eventos y Talleres</h2>
+                <p class="text-center mb-5 text-muted">No te pierdas las actividades más importantes del campus y los talleres que potenciarán tus habilidades.</p>
+                <div id="eventCarousel" class="carousel slide" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <div class="row justify-content-center">
+                                <div class="col-md-8 col-lg-6">
+                                    <div class="card shadow-sm">
+                                        <div class="card-body">
+                                            <h3 class="card-title h5 text-unihelp-green">Taller de Programación Web</h3>
+                                            <p class="card-text"><i class="fas fa-calendar-day me-2"></i> Fecha: 2025-07-25</p>
+                                            <p class="card-text"><i class="fas fa-map-marker-alt me-2"></i> Lugar: Laboratorio de Cómputo 3</p>
+                                            <p class="card-text text-muted">Aprende los fundamentos de HTML, CSS y JavaScript para construir tus propias páginas web interactivas.</p>
+                                            <a href="#" class="btn btn-sm btn-unihelp-green"><i class="fas fa-user-plus me-1"></i> Inscribirse</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <div class="row justify-content-center">
+                                <div class="col-md-8 col-lg-6">
+                                    <div class="card shadow-sm">
+                                        <div class="card-body">
+                                            <h3 class="card-title h5 text-success">Conferencia: IA en la Industria 4.0</h3>
+                                            <p class="card-text"><i class="fas fa-calendar-day me-2"></i> Fecha: 2025-08-05</p>
+                                            <p class="card-text"><i class="fas fa-map-marker-alt me-2"></i> Lugar: Auditorio Principal</p>
+                                            <p class="card-text text-muted">Explora el impacto de la Inteligencia Artificial y la automatización en el mundo laboral del futuro.</p>
+                                            <a href="#" class="btn btn-sm btn-success"><i class="fas fa-info-circle me-1"></i> Ver Detalles</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#eventCarousel" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Anterior</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#eventCarousel" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Siguiente</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        ---
+
+        <section id="noticias" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-4">Últimas Noticias y Anuncios Universitarios</h2>
+                <p class="text-center mb-5 text-muted">Mantente al día con las últimas novedades de la universidad, eventos y comunicados importantes.</p>
+                <div class="list-group">
+                    <a href="#" class="list-group-item list-group-item-action flex-column align-items-start mb-3 shadow-sm">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1 text-unihelp-green">Feria de Empleo 2025: Oportunidades para Egresados</h5>
+                            <small class="text-muted"><i class="fas fa-calendar-alt me-1"></i> 2025-07-10</small>
+                        </div>
+                        <p class="mb-1 text-muted">La universidad invita a todos los estudiantes y egresados a la Feria de Empleo anual, un espacio para conectar con empresas líderes en diversos sectores...</p>
+                        <small>Leer más <i class="fas fa-arrow-right ms-1"></i></small>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action flex-column align-items-start mb-3 shadow-sm">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1 text-success">Convocatoria de Becas Abierta: ¡Postúlate ahora!</h5>
+                            <small class="text-muted"><i class="fas fa-calendar-alt me-1"></i> 2025-07-05</small>
+                        </div>
+                        <p class="mb-1 text-muted">Ya está disponible la nueva convocatoria para becas de excelencia académica y apoyo socioeconómico. Revisa los requisitos y fechas límite...</p>
+                        <small>Leer más <i class="fas fa-arrow-right ms-1"></i></small>
+                    </a>
+                    <a href="#" class="list-group-item list-group-item-action flex-column align-items-start mb-3 shadow-sm">
+                        <div class="d-flex w-100 justify-content-between">
+                            <h5 class="mb-1 text-info">Mantenimiento Programado en Plataforma Virtual</h5>
+                            <small class="text-muted"><i class="fas fa-calendar-alt me-1"></i> 2025-07-03</small>
+                        </div>
+                        <p class="mb-1 text-muted">Se informa a la comunidad estudiantil que la plataforma virtual de clases estará en mantenimiento el día 12 de julio de 8:00 a 12:00 hrs...</p>
+                        <small>Leer más <i class="fas fa-arrow-right ms-1"></i></small>
+                    </a>
+                </div>
+                <div class="text-center mt-4">
+                    <a href="#" class="btn btn-outline-unihelp-green"><i class="fas fa-newspaper me-1"></i> Ver todas las noticias</a>
+                </div>
+            </div>
+        </section>
+
+        ---
+
+        <section id="acerca-de" class="py-5">
+            <div class="container">
+                <h2 class="text-center mb-4">Acerca de UniHelp</h2>
+                <p class="text-center mb-5 text-muted"><strong>UniHelp</strong> es una iniciativa dedicada a mejorar la experiencia estudiantil, proporcionando una plataforma centralizada para la gestión académica y el acceso a recursos esenciales. Nuestra misión es empoderar a los estudiantes, ofreciéndoles las herramientas necesarias para alcanzar su máximo potencial.</p>
+                <p class="text-center mb-5 text-muted">Creemos en la organización, la comunicación efectiva y el apoyo constante como pilares para el éxito universitario.</p>
+
+                <h3 class="text-center mb-4 text-unihelp-green">Nuestro Equipo</h3>
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4 g-4 text-center">
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://via.placeholder.com/150x150?text=Yocelin" class="card-img-top mx-auto mt-3 rounded-circle" alt="Miembro del Equipo Yocelin" style="width: 150px; height: 150px; object-fit: cover;">
+                            <div class="card-body">
+                                <h4 class="card-title h5">Yocelin Liliana de O Moreno</h4>
+                                <p class="card-text text-muted">Coordinadora de Contenido</p>
+                                <div class="social-icons mt-3">
+                                    <a href="#" class="text-unihelp-green me-2"><i class="fab fa-linkedin fa-lg"></i></a>
+                                    <a href="#" class="text-unihelp-green"><i class="fab fa-github fa-lg"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm border border-unihelp-green">
+                            <img src="https://via.placeholder.com/150x150?text=Erick" class="card-img-top mx-auto mt-3 rounded-circle border border-unihelp-green" alt="Miembro del Equipo Erick" style="width: 150px; height: 150px; object-fit: cover;">
+                            <div class="card-body">
+                                <h4 class="card-title h5 text-unihelp-green">Erick Daniel Hernandez Cuellar</h4>
+                                <p class="card-text text-muted">Líder de Desarrollo</p>
+                                <div class="social-icons mt-3">
+                                    <a href="#" class="text-unihelp-green me-2"><i class="fab fa-twitter fa-lg"></i></a>
+                                    <a href="#" class="text-unihelp-green"><i class="fab fa-medium fa-lg"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://via.placeholder.com/150x150?text=Ian" class="card-img-top mx-auto mt-3 rounded-circle" alt="Miembro del Equipo Ian" style="width: 150px; height: 150px; object-fit: cover;">
+                            <div class="card-body">
+                                <h4 class="card-title h5">Ian Gael Perez Ojeda</h4>
+                                <p class="card-text text-muted">Especialista en UX/UI</p>
+                                <div class="social-icons mt-3">
+                                    <a href="#" class="text-unihelp-green me-2"><i class="fab fa-linkedin fa-lg"></i></a>
+                                    <a href="#" class="text-unihelp-green"><i class="fab fa-dribbble fa-lg"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card h-100 shadow-sm">
+                            <img src="https://via.placeholder.com/150x150?text=Ana" class="card-img-top mx-auto mt-3 rounded-circle" alt="Miembro del Equipo Ana" style="width: 150px; height: 150px; object-fit: cover;">
+                            <div class="card-body">
+                                <h4 class="card-title h5">Ana Ramírez</h4>
+                                <p class="card-text text-muted">Coordinadora de Proyectos</p>
+                                <div class="social-icons mt-3">
+                                    <a href="#" class="text-unihelp-green me-2"><i class="fab fa-linkedin fa-lg"></i></a>
+                                    <a href="#" class="text-unihelp-green"><i class="fab fa-github fa-lg"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        ---
+
+        <section id="contacto" class="py-5 bg-light">
+            <div class="container">
+                <h2 class="text-center mb-4">Contáctanos</h2>
+                <p class="text-center mb-5 text-muted">Si tienes alguna pregunta, sugerencia o necesitas ayuda, no dudes en contactarnos.</p>
+                <div class="row">
+                    <div class="col-lg-6 mb-4">
+                        <div class="card shadow-sm p-4 h-100">
+                            <h3 class="h5 mb-3"><i class="fas fa-envelope me-2"></i> Envíanos un Mensaje</h3>
+                            <form action="#" method="POST" class="contact-form">
+                                <div class="mb-3">
+                                    <label for="nombreContacto" class="form-label">Nombre:</label>
+                                    <input type="text" class="form-control" id="nombreContacto" name="nombre" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="emailContacto" class="form-label">Email:</label>
+                                    <input type="email" class="form-control" id="emailContacto" name="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="asuntoContacto" class="form-label">Asunto:</label>
+                                    <input type="text" class="form-control" id="asuntoContacto" name="asunto" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="mensajeContacto" class="form-label">Mensaje:</label>
+                                    <textarea class="form-control" id="mensajeContacto" name="mensaje" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-unihelp-green"><i class="fas fa-paper-plane me-1"></i> Enviar Mensaje</button>
+                            </form>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 mb-4">
+                        <div class="card shadow-sm p-4 h-100">
+                            <h3 class="h5 mb-3"><i class="fas fa-info-circle me-2"></i> Información de Contacto</h3>
+                            <address class="contact-info">
+                                <p><i class="fas fa-at me-2"></i> Email: <a href="mailto:soporte@unihelp.com">soporte@unihelp.com</a></p>
+                                <p><i class="fas fa-phone-alt me-2"></i> Teléfono: (844) 123-4567</p>
+                                <p><i class="fas fa-map-marker-alt me-2"></i> Dirección: Campus Universitario, Edificio Central, Ramos Arizpe, Coahuila.</p>
+                                <p><i class="fas fa-clock me-2"></i> Horario de atención: Lunes a Viernes, 9:00 AM - 5:00 PM</p>
+                            </address>
+                            <div class="ratio ratio-16x9 mt-4">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14742.661073860085!2d-100.95758509999999!3d25.5492429!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x868846312a02b1f9%3A0xc489d7b4e9f7a7d4!2sRamos%20Arizpe%2C%20Coah.!5e0!3m2!1ses-419!2smx!4v1701234567890!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-2">© 2025 UniHelp. Todos los derechos reservados.</p>
+            <div class="social-links mt-2">
+                <a href="#" target="_blank" class="text-white mx-2"><i class="fab fa-facebook-f fa-lg"></i></a>
+                <a href="#" target="_blank" class="text-white mx-2"><i class="fab fa-twitter fa-lg"></i></a>
+                <a href="#" target="_blank" class="text-white mx-2"><i class="fab fa-instagram fa-lg"></i></a>
+                <a href="#" target="_blank" class="text-white mx-2"><i class="fab fa-linkedin-in fa-lg"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <button id="backToTopBtn" class="btn btn-unihelp-green rounded-circle shadow-lg" title="Volver Arriba">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-unihelp-dark text-white">
+                    <h5 class="modal-title" id="loginModalLabel">Iniciar Sesión / Registrarse</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <form>
+                        <div class="mb-3">
+                            <label for="username" class="form-label">Usuario:</label>
+                            <input type="text" class="form-control" id="username" placeholder="Tu matrícula o correo" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="password" class="form-label">Contraseña:</label>
+                            <input type="password" class="form-control" id="password" placeholder="Tu contraseña" required>
+                        </div>
+                        <div class="d-grid gap-2">
+                            <button type="submit" class="btn btn-unihelp-green">Entrar a UniHelp</button>
+                            <button type="button" class="btn btn-outline-secondary">Registrarse</button>
+                        </div>
+                    </form>
+                    <hr>
+                    <p class="text-center text-muted"><small>¿Olvidaste tu contraseña? <a href="#">Haz clic aquí</a></small></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>

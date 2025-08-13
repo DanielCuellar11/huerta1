@@ -1,0 +1,273 @@
+/* Colores y Tipografía Básicos */
+body {
+    font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f8f9fa; /* Fondo ligero */
+}
+
+/* Colores personalizados para UniHelp (NUEVOS VERDES SUAVES) */
+:root {
+    --unihelp-dark-green: #2e7d32; /* Verde bosque profundo */
+    --unihelp-green: #66bb6a;    /* Verde medio suave */
+    --unihelp-light-green: #e8f5e9; /* Verde muy claro, casi blanco */
+}
+
+.bg-unihelp-dark {
+    background-color: var(--unihelp-dark-green) !important;
+}
+
+.text-unihelp-green {
+    color: var(--unihelp-green) !important;
+}
+
+.btn-unihelp-green {
+    background-color: var(--unihelp-green);
+    color: white;
+    border-color: var(--unihelp-green);
+}
+
+.btn-unihelp-green:hover {
+    background-color: #57a15c; /* Un poco más oscuro al pasar el ratón */
+    border-color: #57a15c;
+}
+
+.btn-outline-unihelp-green {
+    color: var(--unihelp-green);
+    border-color: var(--unihelp-green);
+}
+
+.btn-outline-unihelp-green:hover {
+    background-color: var(--unihelp-green);
+    color: white;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    color: var(--unihelp-dark-green); /* Color primario para títulos */
+}
+
+/* Encabezado */
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Estilo para las iniciales U y H del logo */
+.logo h1 .text-unihelp-green {
+    font-weight: bold;
+}
+
+.user-area .btn {
+    border-radius: 20px; /* Botones más redondeados */
+}
+
+/* Secciones Generales */
+section {
+    padding: 60px 0; /* Espaciado uniforme para las secciones */
+}
+
+.bg-light {
+    background-color: #f8f9fa !important; /* Asegura el color de fondo claro */
+}
+
+.text-primary {
+    color: var(--unihelp-dark-green) !important; /* Asegura que el texto primario ahora sea verde oscuro */
+}
+.text-success {
+    color: #28a745 !important; /* Mantener este si quieres un verde más estándar para "éxito" */
+}
+.text-info {
+    color: #17a2b8 !important;
+}
+.text-warning {
+    color: #ffc107 !important;
+}
+
+/* Hero Section */
+.hero {
+    background-image: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url('https://via.placeholder.com/1500x500?text=Fondo+UniHelp'); /* Imagen de fondo sutil */
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.hero .display-4 {
+    font-size: 3.5rem;
+}
+
+.hero .search-bar {
+    max-width: 500px;
+    margin: 30px auto;
+}
+
+/* Dashboard */
+.dashboard-grid .card {
+    border: none;
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.dashboard-grid .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.dashboard-grid .card .h5 {
+    margin-bottom: 15px;
+}
+
+.dashboard-grid .card .icon {
+    font-size: 1.2em;
+    vertical-align: middle;
+}
+
+.progress {
+    height: 15px;
+    background-color: #e9ecef;
+}
+
+.progress-bar {
+    background-color: var(--unihelp-green); /* Barra de progreso verde */
+}
+
+/* Calendario y Tareas */
+#fullcalendar-placeholder {
+    border-radius: 8px;
+    background-color: var(--unihelp-light-green); /* Fondo verde claro para el placeholder */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.task-list ul {
+    max-height: 300px; /* Limita la altura de la lista de tareas */
+    overflow-y: auto; /* Scroll si hay muchas tareas */
+}
+
+.task-list .list-group-item {
+    border-radius: 5px;
+    margin-bottom: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+.task-list .list-group-item-success {
+    background-color: var(--unihelp-light-green) !important; /* Para tareas completadas */
+    color: #155724;
+}
+
+.task-list .list-group-item label {
+    cursor: pointer;
+}
+.task-list .list-group-item label.text-decoration-line-through {
+    color: #6c757d !important;
+}
+
+
+/* Recursos */
+.resource-categories .btn {
+    border-radius: 20px;
+}
+.resource-categories .btn.active {
+    background-color: var(--unihelp-green);
+    color: white;
+}
+
+/* Servicios */
+.services-grid .card {
+    border: 1px solid #eee;
+    border-radius: 10px;
+}
+.services-grid .card i {
+    color: var(--unihelp-green); /* Iconos de servicios en verde */
+}
+
+/* Eventos y Talleres (Carrusel de Bootstrap) */
+#eventCarousel .carousel-item {
+    padding: 30px 0;
+}
+#eventCarousel .card {
+    border: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Noticias */
+.list-group-item {
+    border-left: 5px solid transparent;
+    transition: border-left 0.3s ease;
+}
+.list-group-item:hover {
+    border-left: 5px solid var(--unihelp-green); /* Borde de noticias al pasar el ratón */
+}
+
+/* Acerca de */
+.team-members .card {
+    border: none;
+}
+.team-members .card-img-top {
+    border: 3px solid var(--unihelp-green); /* Borde de imagen de equipo */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+.team-members .social-icons a {
+    font-size: 1.2em;
+    color: var(--unihelp-green); /* Iconos de redes sociales en verde */
+}
+
+/* Resaltado para Erick Daniel */
+.team-members .card.border-unihelp-green {
+    border: 3px solid var(--unihelp-green) !important;
+    box-shadow: 0 0 15px rgba(var(--unihelp-green-rgb), 0.5); /* Sombra para resaltar */
+}
+.team-members .card.border-unihelp-green .card-img-top {
+    border-color: var(--unihelp-green) !important;
+}
+
+/* Contacto */
+.contact-info p {
+    margin-bottom: 10px;
+}
+.contact-info i {
+    width: 25px; /* Alinea los iconos */
+}
+
+.map-placeholder {
+    background-color: var(--unihelp-light-green); /* Fondo verde claro para el mapa */
+    min-height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+}
+
+/* Footer */
+footer .social-links a {
+    transition: color 0.3s ease;
+}
+footer .social-links a:hover {
+    color: var(--unihelp-green) !important; /* Colores de redes sociales del footer */
+}
+
+/* Botón Volver Arriba */
+#backToTopBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    display: none; /* Oculto por defecto, se mostrará con JS */
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+    padding: 0;
+    line-height: 1;
+    z-index: 1000;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Modal de Login */
+.modal-header.bg-unihelp-dark {
+    background-color: var(--unihelp-dark-green) !important;
+}
+.modal-header .btn-close-white {
+    filter: invert(1) grayscale(100%) brightness(200%); /* Hace la X blanca */
+}
